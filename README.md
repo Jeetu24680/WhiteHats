@@ -1,2 +1,4 @@
 # WhiteHats
-This repo is related to information about WhiteHats club of VIT Vellore
+My name is Jitesh Varshney. I am persuing my studies in Computer Science from VIT Vellore.
+I want to join WhiteHats club due to my keen interest towards cybersecurity. I am fascinated by how websites get protected from online bugs and websites provide a encrypted environment to not let someones personal info get leaked. I started to learn cybersecurity using KaliLinux. It would work great for me if I could learn more about cybersecurity through this club.
+Recently the European Commission confirmed a cyberattack on its central mobile device management infrastructure. Attackers accessed limited personal data (staff names and phone numbers). There was no evidence that the mobile devices themselves were compromised, and the breach was contained within about nine hours. Security experts warned that exposed contact details could be used for phishing attacks, showing how even seemingly small breaches can have follow-on risks. The incident highlighted the rising sophistication of threats targeting government systems.
